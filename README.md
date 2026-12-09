@@ -234,3 +234,19 @@ non-blank footage in a sandbox. This is applied automatically by
 See `RESULTS.md` for training curves, the traffic-density sweep findings,
 and behavioral observations, and `results/` for the raw logs, checkpoints,
 plots, and demo videos.
+
+## Credits
+
+[Robustness of SAC and PPO to Random Action Execution Delays in HighwayEnv's Racetrack (PDF in Portuguese)](docs/robustez-sac-ppo-atrasos-racetrack.pdf)
+is the final project for the 2026 Reinforcement Learning course at the Institute
+of Informatics, Federal University of Rio Grande do Sul (UFRGS).
+
+- Gabriel de Senne Amorim ([@gsamorim](https://github.com/gsamorim))
+- Caetano Gubert Meneghetti ([@CaetanoMeneghetti](https://github.com/CaetanoMeneghetti))
+- José Antonio Coutinho de Moraes Filho ([@antoniomoraes85](https://github.com/antoniomoraes85))
+- Fernando Bosquetti Tedesco ([@FernandoTedesco](https://github.com/FernandoTedesco))
+
+### Acknowledgments
+
+Some experiments in this work used computing resources provided by the
+[PCAD infrastructure](https://pcad.inf.ufrgs.br/) at the Institute of Informatics, UFRGS.
